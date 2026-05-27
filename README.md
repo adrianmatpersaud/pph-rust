@@ -1,3 +1,3 @@
-# README
+# {PASS} Artifact
 
 {PASS} reference implementation.
