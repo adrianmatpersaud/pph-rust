@@ -1,0 +1,12 @@
+[package]
+name = "pass-impl"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+gf256 = "0.3.1"
+sha2 = "0.11.0"
+rand = "0.10.0"
+chacha20 = "0.10.0"
+rand_core = "0.10.1"
+getrandom = "0.3"
